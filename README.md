@@ -1,51 +1,65 @@
-# 👋 Hi, I'm Gabriel Olinger
+# Gabriel Olinger
 
-**AI Systems Engineer | Maker | Founder of FITE Labs**  
-Building local-first intelligence systems that merge creativity, engineering, and purpose.
+### AI systems engineer building practical, local-first intelligence
 
----
+I work at the intersection of applied AI, automation, systems architecture, and
+technical education. My focus is turning emerging AI capabilities into useful
+systems that people and small organizations can understand, operate, and own.
 
-## 🧭 About Me
-I design and build intelligent systems that operate independently and responsibly — from edge devices running local AI models to multi-agent frameworks for research, automation, and data analysis.
+I am especially interested in privacy-conscious AI, local model deployment,
+agent workflows, edge computing, and human-centered automation.
 
-My background spans AI engineering, systems architecture, and educational design. I’ve served as a Subject Matter Expert for DeVry University’s *AI in Action* and *AI for All* courses, where I helped define real-world applications of machine learning for students entering the workforce.
+## Selected work
 
-At **FITE Labs**, I focus on creating sustainable, human-centered technologies that integrate physical systems, sensor networks, and AI-driven reasoning — always with an emphasis on privacy, autonomy, and creative empowerment.
+### [FITE Labs website](https://github.com/gabriel-olinger/fite-labs-page)
 
----
+A responsive, accessible website for a local and hybrid AI practice serving
+small businesses. Built with semantic HTML, CSS, and JavaScript and deployed
+with GitHub Pages.
 
-## 🧩 Core Projects
-- **[FITE Labs](https://github.com/gabriel-olinger/fite-labs)** — Central hub for applied intelligence projects and frameworks.  
-- **ACE-I** — An open, local AGI framework for agent orchestration and self-improving offline systems.  
-- **Nug-E** — Intelligent environmental and systems management assistant designed for edge hardware.  
-- **Panel of Experts** — Experimental multi-agent reasoning system using local LLMs.  
-- **AI Tools for Education** — Custom automation and grading systems built for academic environments.
+**[View the live site](https://gabriel-olinger.github.io/fite-labs-page/)** ·
+**[Explore the source](https://github.com/gabriel-olinger/fite-labs-page)**
 
----
+### [FITE Labs](https://github.com/gabriel-olinger/fite-labs)
 
-## ⚙️ Technical Stack
-Python • FastAPI • Docker • Azure • Node.js • PostgreSQL • Kubernetes • LM Studio • Ollama • GitHub Actions
+The public home for my applied-intelligence work. Current areas of development
+include local AI orchestration, environmental sensing, multi-agent reasoning,
+and automation for education and small organizations.
 
----
+> Additional project implementations and case studies are being prepared for
+> public release. I prefer to publish working, documented examples instead of
+> presenting unfinished concepts as finished products.
 
-## 🧠 Philosophy
-Technology should **enhance human creativity**, not replace it.  
-Every system I design follows one rule: *keep the intelligence close to the people who use it.*
+## Experience and perspective
 
----
+- Served as a subject-matter expert for DeVry University's *AI in Action* and
+  *AI for All* courses, helping connect machine-learning concepts with
+  real-world applications.
+- Exploring and building with generative AI since the early wave of public LLM
+  tooling, including Azure OpenAI, Semantic Kernel, retrieval systems, and
+  responsible-AI workflows.
+- Founder of FITE Labs, focused on practical AI integration, training, and
+  local or hybrid systems that give users greater control of their data and
+  infrastructure.
 
-## 🌱 Current Focus
-- Building local-first AI and multi-agent systems  
-- Designing educational tools that make machine learning accessible  
-- Developing frameworks for AI autonomy and reasoning  
+## Tools and technologies
 
----
+`Python` · `FastAPI` · `Docker` · `Azure` · `Node.js` · `PostgreSQL` ·
+`GitHub Actions` · `Ollama` · `LM Studio` · local LLMs and agent workflows
 
-## 📫 Connect
-- **LinkedIn:** [linkedin.com/in/gabriel-olinger](https://linkedin.com/in/gabriel-olinger)  
-- **Email:** [info@fitelabs.com](mailto:info@fitelabs.com)  
-- **GitHub:** [github.com/gabriel-olinger](https://github.com/gabriel-olinger)
+## What I care about
 
----
+- AI systems that solve concrete problems
+- Privacy, ownership, and local-first architecture
+- Clear documentation and maintainable automation
+- Making advanced technology understandable to non-specialists
+- Responsible, human-centered adoption of AI
 
-> *“We think, therefore we are. Family Is The Engine.”*
+## Connect
+
+I am open to conversations about applied AI, AI systems engineering, technical
+education, and automation work.
+
+[LinkedIn](https://linkedin.com/in/gabriel-olinger) ·
+[Email](mailto:info@fitelabs.com) ·
+[FITE Labs](https://gabriel-olinger.github.io/fite-labs-page/)
